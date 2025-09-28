@@ -1,0 +1,30 @@
+body{
+  background-color: lightgray;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+h1{
+  color: darkgreen;
+}
+nav{
+  margin: 15px 0;
+}
+nav a{
+  text-decoration: none;
+  color: blue;
+  margin: 0 5px;
+}
+nav a:hover{
+  text-decoration: underline;
+}
+#score{
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: blue;
+}
+
+#game{
+  border: 2px solid black;
+  display: inline-block;
+  background: white;
+}
